@@ -41,3 +41,8 @@ PORT=3000
 Link endpoint: https://tpintegradorweb2-lucerogonteromartin-production.up.railway.app/
 link repositorioGit:  https://github.com/MartinGonL/TPIntegradorWeb2-LuceroGonteroMartin
 link al video explicativo: https://drive.google.com/file/d/16CEQpTdeht65Ij0vts0zDQ6itQwAdIPo/view?usp=sharing
+
+Usuarios de Prueba:
+administrador "user: admin" "pass: admin123"
+medico: "user: medico1" "pass: medico123"
+enfermero: "usuario: enfermero1 "pass: enfermero123"
